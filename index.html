@@ -1,38 +1,175 @@
 <!DOCTYPE html>
-<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
-<html>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>Gideon's Portfolio</title>
-        <meta name="description" content="">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-        <link rel="stylesheet" href="styles.css">
-    </head>
-    <body>
-        <!--[if lt IE 7]>
-            <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="#">upgrade your browser</a> to improve your experience.</p>
-        <![endif]-->
-        <div id="header"></div>
-        <header class="site-header">
-            <nav class="navigation">
-            <ul>
-                <li class="navbar"><a id="navlink" href="index.html">Home</a></li>
-                <li class="navbar"><a id="navlink" href="bio.html">Bio</a></li>
-                <li class="navbar"><a id="navlink" href="contact.html">Contact</a></li>
-            </ul>
-            </nav>
-        </header>
-        <div style="position: fixed; bottom: 20px; right: 20px; display: flex; z-index: 9999;">
-            <button class="btn" id="bg-btn">Night Mode</button>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A student portfolio showcasing projects, skills, and interests in technology and engineering." />
+  <title>Gideon Antonowicz | Student Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- [EDIT] Change the name/initials and navigation labels if desired. -->
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#home">Gideon<span> Antonowicz</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">BUILD • CREATE • INNOVATE</div>
+          <!-- [EDIT] Replace this headline and intro with your own. -->
+          <h1>Welcome.<br /></h1>
+          <p class="hero-copy">My name is <strong>Gideon Antonowicz</strong>. I'm a high school student interested in technology, engineering, and figuring out how things work. This is what I'm learning and what I'm building.</p>
+          <h1><span class="accent">Take a look around.</span></h1>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work ↗</a>
+            <a class="button button-outline" href="#about">A little about me</a>
+          </div>
         </div>
-        <h1 class="bigheader">Gideon Antonowicz</h1>
-        <p>Welcome to my portfolio!</p>
-        <div class="text-box"></div>
-        <script src="main.js" async defer></script>
-    </body>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="blueprint">
+            <div class="blueprint-img"><img src="images/cog.svg" alt="cog graphic"></div>
+            <div class="blueprint-label">v7-final_final(1)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-kicker">01 / About</div>
+          <h2>A little about me.</h2>
+          <p class="section-intro">A quick introduction to who I am, what I enjoy, and the kinds of problems I like solving.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <!-- [EDIT] Write 2–3 sentences about your interests, goals, and what motivates you. -->
+            <p>I'm currently a high school student exploring the world of engineering and technology. I enjoy learning by doing—whether that's experimenting with code, working on a practical build, or taking something apart to understand how it works.</p>
+            <p>I'm always looking for opportunities to develop new skills, collaborate with others, and turn interesting ideas into real projects.</p>
+          </div>
+          <div class="info-panel">
+            <h3>Things I'm interested in</h3>
+            <!-- [EDIT] Add, remove, or rename these tags. -->
+            <div class="interest-list">
+              <span class="tag">Engineering</span>
+              <span class="tag">Programming</span>
+              <span class="tag">Robotics</span>
+              <span class="tag">3D Design</span>
+              <span class="tag">Electronics</span>
+              <span class="tag">Problem Solving</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-kicker">02 / Selected work</div>
+          <h2>Projects & experiments.</h2>
+          <p class="section-intro">A few examples of things I've made, explored, or am currently working on.</p>
+        </div>
+        <div class="project-grid">
+          <!-- [EDIT] Duplicate a project-card block to add another project. Replace # with a project URL when you have one. -->
+          <article class="project-card">
+            <div class="project-art" aria-hidden="true"><span>⌘</span></div>
+            <div class="project-content">
+              <div class="project-type">Software / Coding</div>
+              <h3>Project One</h3>
+              <p>A short description of what you built, the tools you used, and what you learned along the way.</p>
+              <a class="project-link" href="#contact">View project details ↗</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-art" aria-hidden="true"><span>⚙</span></div>
+            <div class="project-content">
+              <div class="project-type">Engineering / Design</div>
+              <h3>Project Two</h3>
+              <p>Describe a design, build, repair, or experiment. Mention the challenge and how you approached it.</p>
+              <a class="project-link" href="#contact">View project details ↗</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-art" aria-hidden="true"><span>⌁</span></div>
+            <div class="project-content">
+              <div class="project-type">Research / Exploration</div>
+              <h3>Project Three</h3>
+              <p>Showcase a class project, personal investigation, competition entry, or something you're learning.</p>
+              <a class="project-link" href="#contact">View project details ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-kicker">03 / Development</div>
+          <h2>Skills & experience.</h2>
+          <p class="section-intro">A snapshot of tools I'm learning and experiences that are helping me grow.</p>
+        </div>
+        <div class="lower-grid">
+          <div class="content-card">
+            <h3>Technical skills</h3>
+            <!-- [EDIT] Change skill names and --level percentages (0% to 100%). Only show skills you can discuss honestly. -->
+            <div class="skill"><div class="skill-top"><span>Python</span><span>Learning</span></div><div class="skill-track"><div class="skill-fill" style="--level: 55%"></div></div></div>
+            <div class="skill"><div class="skill-top"><span>CAD / 3D Modeling</span><span>Learning</span></div><div class="skill-track"><div class="skill-fill" style="--level: 45%"></div></div></div>
+            <div class="skill"><div class="skill-top"><span>Web Development</span><span>Learning</span></div><div class="skill-track"><div class="skill-fill" style="--level: 40%"></div></div></div>
+            <div class="skill"><div class="skill-top"><span>Problem Solving</span><span>Developing</span></div><div class="skill-track"><div class="skill-fill" style="--level: 70%"></div></div></div>
+          </div>
+          <div class="content-card">
+            <h3>Education & activities</h3>
+            <!-- [EDIT] Add clubs, classes, volunteering, jobs, teams, or awards. -->
+            <div class="timeline-item">
+              <small>20XX – Present</small>
+              <strong>Your High School</strong>
+              <p>Relevant coursework, academic interests, or areas of study.</p>
+            </div>
+            <div class="timeline-item">
+              <small>20XX – Present</small>
+              <strong>Club, Team, or Activity</strong>
+              <p>Describe your role, what you contribute, or a skill you've developed.</p>
+            </div>
+            <div class="timeline-item">
+              <small>20XX</small>
+              <strong>Achievement or Experience</strong>
+              <p>Add an award, event, volunteer experience, or milestone if relevant.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-kicker">04 / Get in touch</div>
+        <h2>Have an idea? Let's connect.</h2>
+        <p>I'm always glad to talk about projects, engineering, technology, or opportunities to learn and collaborate.</p>
+        <div class="contact-links">
+          <!-- [EDIT] Replace the email and profile links. Remove any button you don't use. -->
+          <a class="button button-primary" href="mailto:you@example.com">Email me ↗</a>
+          <a class="button button-outline" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="button button-outline" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <!-- [EDIT] Update the name and year. -->
+    © 2026 Your Name · Built with curiosity.
+  </footer>
+</body>
 </html>
