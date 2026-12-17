@@ -5,10 +5,18 @@
     --light-grad: linear-gradient(0deg,rgb(38, 52, 66) 0%, rgba(101, 131, 161, 1) 100%);
 }
 
+@font-face {
+  font-family: 'RobotoMono';  /* The custom name you want to use */
+  src: url('fonts/Roboto_Mono/static/RobotoMono-Medium.ttf') format('ttf'); /* Path to file */
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;          /* Prevents text from being invisible while loading */
+}
+
 body {
     height: 100%;
     isolation: isolate;
-    background: var(--light-grad);
+    background: var(--light-color);
     background-repeat: no-repeat;
     background-attachment: fixed;
     font-family: Arial, Helvetica, sans-serif;
@@ -24,7 +32,7 @@ body::before {
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background: var(--dark-grad);
+    background: var(--dark-color);
     opacity: 0;
     transition: opacity 1s ease-in-out;
 }
@@ -129,21 +137,19 @@ a:hover::after {
     border-radius: 10px;
     padding: 10px;
     transform: translate(-50%);
-    margin: auto;
-}
-
-.cog-container {
-    width: 100px;
-    height: 100px;
-}
-
-@keyframes spin {
-    from {transform: rotate(0deg);}
-    to {transform: rotate(360deg);}
 }
 
 .spinning-cog {
-    animation: spin 2s linear infinite;
-    transform-origin: center;
-    fill: #b4c1d1; /* Change cog color here */
+    position: fixed;
+    filter: invert(1);
+}
+
+@keyframes spincw {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+@keyframes spinccw {
+    from { transform: rotate(360deg); }
+    to { transform: rotate(0deg);}
 }
